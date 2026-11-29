@@ -1,5 +1,5 @@
 ✈️ ZGKL ATIS MONITOR
-Update: 2026-11-29 05:29:32
+Update: 2026-11-29 10:33:19
 ==============================
 
 ZGKL ARR ATIS Q
@@ -11,4 +11,13 @@ CAVOK
 T 24 /DP 09
 QNH 1024 HPA
 ADZ YOU HAVE INFO Q.
+--------------------
+ZGKL DEP ATIS S
+0800Z DEP RWY 01
+TA 3000 /TRL 3600
+WIND VRB/2MPS
+CAVOK
+T 25 /DP 06
+QNH 1023 HPA
+ADZ YOU HAVE INFO S.
 --------------------

@@ -1,5 +1,5 @@
 ✈️ ZGNN ATIS MONITOR
-Update: 2026-12-26 08:25:12
+Update: 2026-12-26 14:25:25
 ==============================
 
 ZGNN ARR ATIS J
